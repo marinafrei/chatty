@@ -1,7 +1,7 @@
 /* One stylesheet for the whole app. Calm and friendly: white, soft greys, round shapes, and black only for the main buttons. */
 :root {
-  --ink: #0d0d0d;
-  --muted: purple;
+  --ink: #57354e;
+  --muted: rgb(128, 70, 135);
   --line: #e8e8ea;
   --soft: #f4f4f5;
   --side: #fafafa;
